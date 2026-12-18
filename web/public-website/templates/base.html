@@ -1,0 +1,61 @@
+
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Jobsvai | Job Portal</title>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        navy: '#1E3A8A',
+                        teal: '#0D9488',
+                        amber: '#D97706'
+                    }
+                }
+            }
+        }
+    </script>
+
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+</head>
+
+<body class="bg-white text-gray-800">
+
+    <!-- Header -->
+    <header class="bg-navy text-white">
+        <nav class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+
+            <h1 class="text-2xl font-bold">
+                Jobs<span class="text-teal">vai</span>
+            </h1>
+
+            <div class="space-x-6">
+    <a href="/" class="hover:text-amber">Home</a>
+    <a href="#features" class="hover:text-amber">Why Jobsvai</a>
+    <a href="/admin/" class="hover:text-amber">Admin</a>
+</div>
+
+        </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        {% block content %}
+        {% endblock %}
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-navy text-white text-center py-6">
+        <p>© 2026 Jobsvai. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
